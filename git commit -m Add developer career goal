@@ -1,0 +1,17 @@
+[1mdiff --git a/app.js b/app.js[m
+[1mindex 6228cd2..da5a3b1 100644[m
+[1m--- a/app.js[m
+[1m+++ b/app.js[m
+[36m@@ -1,6 +1,9 @@[m
+ const developer = "Full Stack Developer";[m
+[31m-const name = "Marron Serrano";[m
+[32m+[m[32mconst fname = "Marron Serrano";[m
+[32m+[m
+[32m+[m[32mconst goal = "Become a Full Stack Web Engineer";[m
+ [m
+ console.log("Developer: " + developer);[m
+[31m-console.log("Name: " + name);[m
+[32m+[m[32mconsole.log("Name: " + fname);[m
+[32m+[m[32mconsole.log("Goal: " + goal);[m
+ console.log("Welcome to Git!");[m
+\ No newline at end of file[m
