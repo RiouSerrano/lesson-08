@@ -1,6 +1,9 @@
 const developer = "Full Stack Developer";
-const name = "Marron Serrano";
+const fname = "Marron Serrano";
+
+const goal = "Become a Full Stack Web Engineer";
 
 console.log("Developer: " + developer);
-console.log("Name: " + name);
+console.log("Name: " + fname);
+console.log("Goal: " + goal);
 console.log("Welcome to Git!");
